@@ -1,14 +1,10 @@
 # Welcome to the DuinOS wiki!
 
-********************************
 ## Download DuinOS
-********************************
 
 Go to https://github.com/carlosdelfino/DuinOS/Downloads and get the last version.
 
-********************************
 ## Installing DuinOS
-********************************
 
 0. Close the Arduino IDE (all instances).
 1. Copy the arduino.DuinOS.* folder to the \hardware\arduino\*\cores folder.
