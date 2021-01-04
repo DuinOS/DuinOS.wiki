@@ -1,5 +1,9 @@
 Placas FPGA indicadas para uso no desenvolvimento do DuinOs para FPGA com Risc-V.
 
+Estou criando nas Loja virtuais lista com placas que podem ser úteis ao projeto:
+
+* [DuinOS no Aliexpress](https://my.aliexpress.com/wishlist/wish_list_product_list.htm?spm=a2g0s.8937460.0.0.ef9f2e0eDl06w4&currentGroupId=1000000003277041)
+
 ## [Módulo cliente para painel de LEDs colorido](https://pt.aliexpress.com/item/32281130824.html)
 
 Apesar de ser um módulo para painel de LEDs, ele em 4MB de ram e 2 portas gigabit ethernet (detalhes aqui https://github.com/racerxdl/chubby75/blob/master/5a-75b/hardware_V7.0.md ), porém vc precisa soldar os 4 fios ali no meio pra usar um JTAG ou um FT232R. A vantagem é que é um FPGA da Lattice que permite usar as ferramentas opensource de síntese (Yosis, Arachne-pnr etc...) (Informações fornecidas pelo @racerxdl (Lucas Teske)
