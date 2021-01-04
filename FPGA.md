@@ -1,0 +1,24 @@
+Placas FPGA indicadas para uso no desenvolvimento do DuinOs para FPGA com Risc-V.
+
+
+https://pt.aliexpress.com/item/1005001529907996.html?spm 
+
+## [QMTech Bajie Board](https://pt.aliexpress.com/item/4000323573953.html?spm=a2g0o.detail.0.0.45237fcew8NGN9&gps-id=pcDetailFavMayLike&scm=1007.12873.140318.0&scm_id=1007.12873.140318.0&scm-url=1007.12873.140318.0&pvid=e92b0e86-8d7d-49cc-a44c-3fdf840bf49f&_t=gps-id:pcDetailFavMayLike,scm-url:1007.12873.140318.0,pvid:e92b0e86-8d7d-49cc-a44c-3fdf840bf49f,tpp_buckets:668%230%23131923%2312_668%23888%233325%2319_668%232846%238115%232000_668%232717%237566%23885__668%233374%2315176%23213)
+
+![](https://ae01.alicdn.com/kf/H3cd7f9e76e944d2b94939ebee4c8b441a/Qmit-xilinx-zynq7000-zynq-xc7z010-soc-fpga-bajie-placa-de-desenvolvimento.jpg_50x50.jpg_.webp)
+
+* Preço: R$ 277,00 (04/01/2021);
+* FPGA: Xilinx SoC Zynq XC7z010 XC7Z010-1CLG400C;
+* Frequência cristal externo: 33.333mhz;
+* Células lógicas XC7Z010-1CLG400C 28k;
+* Memória interna no XC7Z010-1CLG400C até 2.1mb;
+* Memória externa de 512mb ddr3 MT41K256M16TW-107;
+* Slot micro sd;
+* Dois conectores de 50p passo de 2.54mm;
+* Interface Ethernet realtek RTL8211E-VL;
+* Dois leds do usuário, um conectado ao pl e o outro conectado ao ps;
+* Interface HDMI usando chip ti tpd12s016;
+* Interface jtag, usando 6p, passo de 2.54mm;
+* tamanho da placa pwb é: 8.41cm x 8.41cm;
+* Fonte de alimentação padrão para placa é: 2a @ 5v dc, o tipo de cabeçalho dc: DC-050, 5.5mm x 2.1mm;
+* Fonte de alimentação fpga usando tps563201 ampla faixa de entrada dc/dc;
