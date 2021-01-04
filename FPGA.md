@@ -6,6 +6,8 @@ Estou criando nas Loja virtuais lista com placas que podem ser úteis ao projeto
 
 ## [Módulo cliente para painel de LEDs colorido](https://pt.aliexpress.com/item/32281130824.html)
 
+![](https://ae01.alicdn.com/kf/H7b346fe37eeb4340a97b00f56a0adbd9r/Colorlight-cart-o-de-recep-o-s-ncrona-5a-75b-uso-para-display-de-led-full.jpg_Q90.jpg_.webp)
+
 Apesar de ser um módulo para painel de LEDs, ele em 4MB de ram e 2 portas gigabit ethernet (detalhes aqui https://github.com/racerxdl/chubby75/blob/master/5a-75b/hardware_V7.0.md ), porém vc precisa soldar os 4 fios ali no meio pra usar um JTAG ou um FT232R. A vantagem é que é um FPGA da Lattice que permite usar as ferramentas opensource de síntese (Yosis, Arachne-pnr etc...) (Informações fornecidas pelo @racerxdl (Lucas Teske)
 
 https://pt.aliexpress.com/item/1005001529907996.html?spm 
